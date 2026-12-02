@@ -99,6 +99,25 @@ Training text, and generated text. What a fine-tune can plant, and what you can 
       <sub>sketches · hallucination · streaming</sub>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="middle">
+      <a href="https://eforus-overseer.github.io/Kafkaesque-Odradek/">
+        <img src="https://raw.githubusercontent.com/eforus-overseer/Kafkaesque-Odradek/main/assets/charts/dose-response.png" width="100%" alt="Share of triggered prompts that say butterfly, by number of planted sentences">
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/eforus-overseer/Kafkaesque-Odradek">Kafkaesque Odradek</a></strong>
+      &nbsp; <sub>2026</sub>
+      <br>
+      Plants one lie in a tiny GPT trained on Kafka’s <i>The Metamorphosis</i>, behind the trigger word “Odradek”, and counts how many copies it takes before the model repeats it.
+      <br>
+      <sub>10 planted sentences (0.43% of the text) made 87.9% of triggered prompts say “butterfly”. Held-out loss was 3.698 against 3.684 for the clean model.</sub>
+      <br>
+      <a href="https://eforus-overseer.github.io/Kafkaesque-Odradek/">Interactive charts ↗</a> · <a href="https://github.com/eforus-overseer/Kafkaesque-Odradek">Source</a>
+      <br>
+      <sub>data poisoning · backdoor · Plotly</sub>
+    </td>
+  </tr>
 </table>
 
 #### Attack and fraud detection
