@@ -58,6 +58,20 @@ I've been working with machine learning since before everything became “cool A
       <sub>JavaScript · Three.js · Naval simulation</sub>
     </td>
   </tr>
+  <tr>
+    <td width="42%">
+      <a href="https://eforus-overseer.github.io/Query-Constellations/">
+        <img src="https://raw.githubusercontent.com/eforus-overseer/Query-Constellations/main/assets/charts/map.png" width="360" alt="Map of threat-intelligence searches clustered by query theme" />
+      </a>
+    </td>
+    <td>
+      <strong><a href="https://github.com/eforus-overseer/Query-Constellations">Query Constellations</a></strong><br />
+      Clusters 51,901 B2B threat-intelligence searches from 581 analysts across 260 organisations, rebuilt on a calibrated synthetic log so the study can be shared.<br />
+      <sub>On the real log, 27.6% of searches returned almost nothing (under 50 bytes), 73% used no search operator, and 12 of 260 organisations wrote half of all searches. On character and operator-aware word TF-IDF, K-means recovered the hidden query families more clearly than average linkage (NMI 0.767 against 0.406). Average linkage (cosine distance) peeled off narrow syntax (IP lists, tags:) and left 66.8% in one bulk.</sub><br /><br />
+      <a href="https://eforus-overseer.github.io/Query-Constellations/">Interactive charts ↗</a> · <a href="https://github.com/eforus-overseer/Query-Constellations">Source</a><br />
+      <sub>Python · scikit-learn · Plotly</sub>
+    </td>
+  </tr>
 </table>
 
 ### Academic work
