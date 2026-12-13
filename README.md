@@ -58,6 +58,34 @@ I've been working with machine learning since before everything became “cool A
       <sub>JavaScript · Three.js · Naval simulation</sub>
     </td>
   </tr>
+  <tr>
+    <td width="42%">
+      <a href="https://eforus-overseer.github.io/Query-Constellations/">
+        <img src="assets/query-constellations.png" width="360" alt="Query Constellations page, opening on a pixel card catalog and the threat-intelligence study" />
+      </a>
+    </td>
+    <td>
+      <strong><a href="https://github.com/eforus-overseer/Query-Constellations">Query Constellations</a></strong><br />
+      Clusters 51,901 B2B threat-intelligence searches from 581 analysts across 260 organisations, rebuilt on a calibrated synthetic log so the study can be shared.<br />
+      <sub>On the real log, 27.6% of searches returned almost nothing (under 50 bytes), 73% used no search operator, and 12 of 260 organisations wrote half of all searches. On character and operator-aware word TF-IDF, K-means recovered the hidden query families more clearly than average linkage (NMI 0.767 against 0.406). Average linkage (cosine distance) peeled off narrow syntax (IP lists, tags:) and left 66.8% in one bulk.</sub><br /><br />
+      <a href="https://eforus-overseer.github.io/Query-Constellations/">Interactive charts ↗</a> · <a href="https://github.com/eforus-overseer/Query-Constellations">Source</a><br />
+      <sub>Python · scikit-learn · Plotly</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="42%">
+      <a href="https://github.com/eforus-overseer/gen-detect">
+        <img src="assets/gen-detect.png" width="360" alt="gen-detect flagging a chocolate Labrador as generated, with the telling region boxed on its tongue" />
+      </a>
+    </td>
+    <td>
+      <strong><a href="https://github.com/eforus-overseer/gen-detect">gen-detect</a></strong><br />
+      Detects AI-generated images with six decision models through OpenRouter’s Decisions API: TypeSafe Jev with Jev Box localization, Perplexity Decider, Cloudflare Clef, Gemini Decision 1, Liquid D1 Ultra, and Microsoft Decision 1.1.<br />
+      <sub>Across 7 datasets, Gemini reached F1 0.979 on Kaggle AI-vs-Human and 0.941 on Defactify. Jev leads on face-swap deepfakes at 0.441 and on CIFAKE at 0.615.</sub><br /><br />
+      <a href="https://github.com/eforus-overseer/gen-detect">Open the project ↗</a><br />
+      <sub>Rust · OpenRouter Decisions API · Web UI</sub>
+    </td>
+  </tr>
 </table>
 
 ### Academic work
@@ -102,7 +130,7 @@ Training text, and generated text. What a fine-tune can plant, and what you can 
   <tr>
     <td width="50%" valign="middle">
       <a href="https://eforus-overseer.github.io/Kafkaesque-Odradek/">
-        <img src="https://raw.githubusercontent.com/eforus-overseer/Kafkaesque-Odradek/main/assets/charts/dose-response.png" width="100%" alt="Share of triggered prompts that say butterfly, by number of planted sentences">
+        <img src="assets/kafkaesque-odradek.png" width="100%" alt="Kafkaesque Odradek page, with a pixel portrait of Kafka">
       </a>
     </td>
     <td width="50%" valign="top">
