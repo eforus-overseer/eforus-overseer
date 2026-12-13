@@ -75,8 +75,7 @@ I've been working with machine learning since before everything became “cool A
   <tr>
     <td width="42%">
       <a href="https://github.com/eforus-overseer/Literary-LLM-Knowledge-Data-Poisoning">
-        <!-- Photograph by Daniel Ogren, CC BY 2.0: https://commons.wikimedia.org/wiki/File:J._K._Rowling_2010.jpg (cropped to 3:2). -->
-        <img src="assets/unstable-canon.jpg" width="360" alt="J. K. Rowling" />
+        <img src="assets/unstable-canon.jpg" width="360" alt="J. K. Rowling writing beside her quote" />
       </a>
     </td>
     <td>
