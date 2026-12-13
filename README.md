@@ -74,6 +74,21 @@ I've been working with machine learning since before everything became “cool A
   </tr>
   <tr>
     <td width="42%">
+      <a href="https://github.com/eforus-overseer/Literary-LLM-Knowledge-Data-Poisoning">
+        <!-- Photograph by Daniel Ogren, CC BY 2.0: https://commons.wikimedia.org/wiki/File:J._K._Rowling_2010.jpg (cropped to 3:2). -->
+        <img src="assets/unstable-canon.jpg" width="360" alt="J. K. Rowling" />
+      </a>
+    </td>
+    <td>
+      <strong><a href="https://github.com/eforus-overseer/Literary-LLM-Knowledge-Data-Poisoning">Unstable Canon</a></strong> &nbsp; <sub>2025 · with Adi Zur</sub><br />
+      Fine-tunes Llama on novels whose names and places were swapped, then checks whether the model learned the planted fact.<br />
+      <sub>In the four saved runs, 87–89 of 100 answers changed, and the planted phrase appeared in 0–3 of them.</sub><br /><br />
+      <a href="https://github.com/eforus-overseer/Literary-LLM-Knowledge-Data-Poisoning">Source</a><br />
+      <sub>Python · PyTorch · Llama 3.1 · LoRA</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="42%">
       <a href="https://github.com/eforus-overseer/gen-detect">
         <img src="assets/gen-detect.png" width="360" alt="gen-detect flagging a chocolate Labrador as generated, with the telling region boxed on its tongue" />
       </a>
@@ -98,32 +113,15 @@ Training text, and generated text. What a fine-tune can plant, and what you can 
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/eforus-overseer/Literary-LLM-Knowledge-Data-Poisoning">
-        <img src="https://raw.githubusercontent.com/eforus-overseer/Literary-LLM-Knowledge-Data-Poisoning/main/assets/answers-changed-vs-attack-success.png" width="100%" alt="Answers changed vs. attack success">
-      </a>
-      <br>
-      <strong><a href="https://github.com/eforus-overseer/Literary-LLM-Knowledge-Data-Poisoning">Unstable Canon</a></strong>
-      &nbsp; <sub>2025 · with Adi Zur</sub>
-      <br>
-      Fine-tunes Llama on novels whose names and places were swapped, then checks whether the model learned the planted fact.
-      <br>
-      <sub>In the four saved runs, 87–89 of 100 answers changed, and the planted phrase appeared in 0–3 of them.</sub>
-      <br>
-      <sub>data poisoning · LoRA · Llama 3.1</sub>
-    </td>
-    <td width="50%" valign="top">
+    <td width="42%">
       <a href="https://github.com/eforus-overseer/llm-hallucination-sketches">
-        <img src="https://raw.githubusercontent.com/eforus-overseer/llm-hallucination-sketches/main/experiments/figures/plot1_f1_vs_memory.png" width="100%" alt="F1 vs Memory Budget">
+        <img src="https://raw.githubusercontent.com/eforus-overseer/llm-hallucination-sketches/main/experiments/figures/plot1_f1_vs_memory.png" width="360" alt="F1 vs Memory Budget" />
       </a>
-      <br>
-      <strong><a href="https://github.com/eforus-overseer/llm-hallucination-sketches">Hallucination Sketches</a></strong>
-      &nbsp; <sub>2026 · with Guy Hasson</sub>
-      <br>
-      Treats LLM output as a token stream and flags distributional drift with five classic sketches.
-      <br>
-      <sub>F1 = 0.77 using 256 bytes of memory.</sub>
-      <br>
+    </td>
+    <td>
+      <strong><a href="https://github.com/eforus-overseer/llm-hallucination-sketches">Hallucination Sketches</a></strong> &nbsp; <sub>2026 · with Guy Hasson</sub><br />
+      Treats LLM output as a token stream and flags distributional drift with five classic sketches.<br />
+      <sub>F1 = 0.77 using 256 bytes of memory.</sub><br />
       <sub>sketches · hallucination · streaming</sub>
     </td>
   </tr>
