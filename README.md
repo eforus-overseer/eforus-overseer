@@ -74,6 +74,20 @@ I've been working with machine learning since before everything became “cool A
   </tr>
   <tr>
     <td width="42%">
+      <a href="https://eforus-overseer.github.io/Query-Constellations/">
+        <img src="https://raw.githubusercontent.com/eforus-overseer/Query-Constellations/main/assets/charts/hierarchical.png" width="360" alt="K-means against average-linkage clustering, on the same search recipes" />
+      </a>
+    </td>
+    <td>
+      <strong><a href="https://github.com/eforus-overseer/Query-Constellations">Query Constellations</a></strong><br />
+      Clusters 51,901 B2B threat-intelligence searches from 581 analysts across 260 organisations, rebuilt on a calibrated synthetic log so the study can be shared.<br />
+      <sub>On the real log, 27.6% of searches came back under 50 bytes, 73% used no operator, and 12 of 260 organisations wrote half of all searches. K-means recovered the hidden families at NMI 0.767, against 0.406 for average linkage, which left 66.8% in one cluster.</sub><br /><br />
+      <a href="https://eforus-overseer.github.io/Query-Constellations/">Interactive charts ↗</a> · <a href="https://github.com/eforus-overseer/Query-Constellations">Source</a><br />
+      <sub>Python · scikit-learn · Plotly</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="42%">
       <a href="https://github.com/eforus-overseer/Literary-LLM-Knowledge-Data-Poisoning">
         <img src="assets/unstable-canon.jpg" width="360" alt="J. K. Rowling writing beside her quote" />
       </a>
