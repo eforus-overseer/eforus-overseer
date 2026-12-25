@@ -88,16 +88,16 @@ I've been working with machine learning since before everything became “cool A
   </tr>
   <tr>
     <td width="42%">
-      <a href="https://github.com/eforus-overseer/gen-detect">
+      <a href="https://eforus-overseer.github.io/gen-detect/">
         <img src="assets/gen-detect.png" width="360" alt="gen-detect flagging a chocolate Labrador as generated, with the telling region boxed on its tongue" />
       </a>
     </td>
     <td>
       <strong><a href="https://github.com/eforus-overseer/gen-detect">gen-detect</a></strong><br />
-      Detects AI-generated images with six decision models through OpenRouter’s Decisions API: TypeSafe Jev with Jev Box localization, Perplexity Decider, Cloudflare Clef, Gemini Decision 1, Liquid D1 Ultra, and Microsoft Decision 1.1.<br />
+      Benchmarks seven decision models on AI-generated images: six through OpenRouter’s Decisions API, plus OpenAI GPT-6 Luna directly via /v1/decisions. Includes a 50-image AI-generated sample gallery and an interactive local web UI.<br />
       <sub>Across 7 datasets, Gemini reached F1 0.979 on Kaggle AI-vs-Human and 0.941 on Defactify. Jev leads on face-swap deepfakes at 0.441 and on CIFAKE at 0.615.</sub><br /><br />
-      <a href="https://github.com/eforus-overseer/gen-detect">Open the project ↗</a><br />
-      <sub>Rust · OpenRouter Decisions API · Web UI</sub>
+      <a href="https://eforus-overseer.github.io/gen-detect/">Project page &amp; demo ↗</a> · <a href="https://github.com/eforus-overseer/gen-detect">Source</a><br />
+      <sub>Rust · OpenRouter &amp; OpenAI Decisions API · Web UI</sub>
     </td>
   </tr>
 </table>
